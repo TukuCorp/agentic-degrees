@@ -2,15 +2,11 @@
 
 Self-study workspace for two MIT OpenCourseWare degree-equivalent tracks, electrical engineering and software engineering, plus authored lessons that turn the course material into teachable artifacts. The workspace holds the downloaded curriculum, the lesson plans and progress records, and a checker that keeps authored lessons consistent.
 
-```mermaid
-flowchart LR
-    Cur["curriculum.json<br/>19 courses, two tracks"] --> DL["download_ocw.py"]
-    DL --> OCW["mit-ocw-curriculum/<br/>notes, assignments, exams, manifest"]
-    OCW --> TW["teach-workspace/<br/>mission, lesson map, lessons, records"]
-    TW --> Chk["verify_workspace.py"]
-    TW --> Pages["gap-ee-week1<br/>GitHub Pages lessons"]
-    Research["research/ and plans/"] --> TW
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/architecture-light.svg">
+  <img alt="Architecture diagram" src=".github/assets/architecture-light.svg">
+</picture>
 
 ## What is here
 
